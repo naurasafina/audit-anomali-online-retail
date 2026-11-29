@@ -1,0 +1,64 @@
+Country,Jenis,Jumlah
+Australia,Harga nol/negatif,3
+Australia,Indikasi duplikat,1
+Australia,Nilai ekstrem,11
+Bahrain,Tanpa ID pelanggan,2
+Channel Islands,Entri manual,2
+Channel Islands,Indikasi duplikat,1
+Cyprus,Entri manual,2
+Cyprus,Indikasi duplikat,11
+EIRE,Entri manual,12
+EIRE,Harga nol/negatif,4
+EIRE,Indikasi duplikat,12
+EIRE,Nilai ekstrem,15
+EIRE,Tanpa ID pelanggan,711
+Finland,Entri manual,1
+France,Entri manual,10
+France,Harga nol/negatif,1
+France,Indikasi duplikat,16
+France,Nilai ekstrem,4
+France,Tanpa ID pelanggan,66
+Germany,Entri manual,16
+Germany,Harga nol/negatif,2
+Germany,Indikasi duplikat,15
+Germany,Nilai ekstrem,1
+Hong Kong,Entri manual,6
+Hong Kong,Indikasi duplikat,4
+Hong Kong,Nilai ekstrem,2
+Hong Kong,Tanpa ID pelanggan,288
+Israel,Indikasi duplikat,3
+Israel,Tanpa ID pelanggan,47
+Italy,Entri manual,1
+Japan,Entri manual,3
+Japan,Nilai ekstrem,3
+Netherlands,Entri manual,1
+Netherlands,Harga nol/negatif,4
+Netherlands,Nilai ekstrem,8
+Norway,Entri manual,6
+Norway,Harga nol/negatif,1
+Portugal,Entri manual,14
+Portugal,Indikasi duplikat,9
+Portugal,Nilai ekstrem,2
+Portugal,Tanpa ID pelanggan,39
+RSA,Entri manual,1
+RSA,Harga nol/negatif,1
+Singapore,Entri manual,14
+Singapore,Nilai ekstrem,5
+Spain,Entri manual,3
+Spain,Harga nol/negatif,1
+Spain,Indikasi duplikat,5
+Spain,Nilai ekstrem,6
+Sweden,Entri manual,1
+Sweden,Indikasi duplikat,1
+Sweden,Nilai ekstrem,1
+Switzerland,Harga nol/negatif,1
+Switzerland,Indikasi duplikat,8
+Switzerland,Tanpa ID pelanggan,125
+United Kingdom,Entri manual,478
+United Kingdom,Harga nol/negatif,2499
+United Kingdom,Indikasi duplikat,5178
+United Kingdom,Jumlah tidak wajar,1336
+United Kingdom,Nilai ekstrem,472
+United Kingdom,Tanpa ID pelanggan,133600
+Unspecified,Indikasi duplikat,4
+Unspecified,Tanpa ID pelanggan,202

@@ -1,0 +1,79 @@
+Bulan,Jenis,Jumlah
+2010-12,Entri manual,39
+2010-12,Harga nol/negatif,273
+2010-12,Indikasi duplikat,500
+2010-12,Jumlah tidak wajar,70
+2010-12,Nilai ekstrem,52
+2010-12,Tanpa ID pelanggan,15631
+2011-01,Entri manual,24
+2011-01,Harga nol/negatif,140
+2011-01,Indikasi duplikat,247
+2011-01,Jumlah tidak wajar,96
+2011-01,Nilai ekstrem,19
+2011-01,Tanpa ID pelanggan,13235
+2011-02,Entri manual,27
+2011-02,Harga nol/negatif,127
+2011-02,Indikasi duplikat,228
+2011-02,Jumlah tidak wajar,48
+2011-02,Nilai ekstrem,10
+2011-02,Tanpa ID pelanggan,7344
+2011-03,Entri manual,62
+2011-03,Harga nol/negatif,246
+2011-03,Indikasi duplikat,309
+2011-03,Jumlah tidak wajar,134
+2011-03,Nilai ekstrem,31
+2011-03,Tanpa ID pelanggan,8926
+2011-04,Entri manual,43
+2011-04,Harga nol/negatif,261
+2011-04,Indikasi duplikat,215
+2011-04,Jumlah tidak wajar,186
+2011-04,Nilai ekstrem,21
+2011-04,Tanpa ID pelanggan,6718
+2011-05,Entri manual,43
+2011-05,Harga nol/negatif,245
+2011-05,Indikasi duplikat,248
+2011-05,Jumlah tidak wajar,117
+2011-05,Nilai ekstrem,26
+2011-05,Tanpa ID pelanggan,8122
+2011-06,Entri manual,33
+2011-06,Harga nol/negatif,186
+2011-06,Indikasi duplikat,265
+2011-06,Jumlah tidak wajar,107
+2011-06,Nilai ekstrem,51
+2011-06,Tanpa ID pelanggan,9038
+2011-07,Entri manual,66
+2011-07,Harga nol/negatif,188
+2011-07,Indikasi duplikat,251
+2011-07,Jumlah tidak wajar,117
+2011-07,Nilai ekstrem,41
+2011-07,Tanpa ID pelanggan,12016
+2011-08,Entri manual,29
+2011-08,Harga nol/negatif,133
+2011-08,Indikasi duplikat,220
+2011-08,Jumlah tidak wajar,50
+2011-08,Nilai ekstrem,34
+2011-08,Tanpa ID pelanggan,7622
+2011-09,Entri manual,45
+2011-09,Harga nol/negatif,160
+2011-09,Indikasi duplikat,365
+2011-09,Jumlah tidak wajar,98
+2011-09,Nilai ekstrem,62
+2011-09,Tanpa ID pelanggan,9404
+2011-10,Entri manual,87
+2011-10,Harga nol/negatif,238
+2011-10,Indikasi duplikat,773
+2011-10,Jumlah tidak wajar,146
+2011-10,Nilai ekstrem,66
+2011-10,Tanpa ID pelanggan,10047
+2011-11,Entri manual,59
+2011-11,Harga nol/negatif,266
+2011-11,Indikasi duplikat,1368
+2011-11,Jumlah tidak wajar,137
+2011-11,Nilai ekstrem,77
+2011-11,Tanpa ID pelanggan,19113
+2011-12,Entri manual,14
+2011-12,Harga nol/negatif,54
+2011-12,Indikasi duplikat,279
+2011-12,Jumlah tidak wajar,30
+2011-12,Nilai ekstrem,40
+2011-12,Tanpa ID pelanggan,7864
